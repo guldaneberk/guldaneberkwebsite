@@ -234,3 +234,17 @@ a.kart:hover { transform: translateY(-3px); }
 .konular { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .konular li { background: var(--kart); border-radius: 18px; padding: 18px 22px; font-family: var(--baslik); font-weight: 600; color: var(--gok); }
 @media (max-width: 820px) { .ebeveyn-bant { grid-template-columns: 1fr; } }
+.form { display: grid; gap: 14px; }
+.form label { display: grid; gap: 6px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.form label span { font-weight: 600; letter-spacing: 0; text-transform: none; opacity: .8; }
+.form input, .form select, .form textarea {
+  font: inherit; font-size: 1.05rem; letter-spacing: 0; text-transform: none; color: var(--murekkep);
+  background: var(--kart); border: 0; border-radius: 14px; padding: 14px 16px; width: 100%;
+}
+.form textarea { resize: vertical; }
+.form .dugme { justify-self: start; cursor: pointer; }
+.form-not { font-size: 0.9rem !important; opacity: .85; margin: 0; }
+.kucuk-yollar { font-size: 1rem !important; }
+.kucuk-yollar a { color: var(--kart); font-weight: 700; }
+.form .etiket-satir span { font-size: 0.9rem; }
+button.dugme { font-family: var(--govde); }
