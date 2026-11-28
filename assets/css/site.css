@@ -248,3 +248,5 @@ a.kart:hover { transform: translateY(-3px); }
 .kucuk-yollar a { color: var(--kart); font-weight: 700; }
 .form .etiket-satir span { font-size: 0.9rem; }
 button.dugme { font-family: var(--govde); }
+.form label span.etiket-satir { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; opacity: 1; }
+.form label span.etiket-satir span { font-size: 0.9rem; font-weight: 600; letter-spacing: 0; text-transform: none; opacity: .8; }
