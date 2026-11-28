@@ -250,3 +250,5 @@ a.kart:hover { transform: translateY(-3px); }
 button.dugme { font-family: var(--govde); }
 .form label span.etiket-satir { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; opacity: 1; }
 .form label span.etiket-satir span { font-size: 0.9rem; font-weight: 600; letter-spacing: 0; text-transform: none; opacity: .8; }
+.kart .kimin-etiket { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mercan); margin: 0 0 8px; }
+.vurgu-cumle { font-style: italic; font-size: 1.2rem; border-left: 4px solid var(--mercan); padding: 4px 0 4px 20px; margin: 0; max-width: 52ch; }
