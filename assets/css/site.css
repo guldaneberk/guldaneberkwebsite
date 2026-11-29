@@ -254,3 +254,8 @@ button.dugme { font-family: var(--govde); }
 .vurgu-cumle { font-style: italic; font-size: 1.2rem; border-left: 4px solid var(--mercan); padding: 4px 0 4px 20px; margin: 0; max-width: 52ch; }
 .hakkimda .unvan-k { font-size: 0.85rem !important; font-weight: 800; letter-spacing: 0.08em; color: var(--gok); margin: 0 0 10px; }
 .hakkimda .uzmanlik-baslik { font-size: 0.78rem !important; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mercan); margin: 28px 0 10px; }
+.program-bilgi { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 0; }
+.program-bilgi div { background: var(--kart); border-radius: 18px; padding: 20px 22px; }
+.program-bilgi dt { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mercan); margin-bottom: 6px; }
+.program-bilgi dd { margin: 0; font-family: var(--baslik); font-weight: 600; color: var(--gok); font-size: 1.1rem; }
+#kayitta h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
