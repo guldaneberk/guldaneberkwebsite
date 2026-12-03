@@ -22,7 +22,7 @@
   }
 })();
 
-// Bağlantılar sayfasından (?b=1) gelindiyse sol altta "← Bağlantılar" düğmesi gösterir.
+// Bağlantılar sayfasından (?b=1) gelindiyse üst şeritte, logonun yanında "← Bağlantılar" düğmesi gösterir.
 (function () {
   if (!new URLSearchParams(window.location.search).has("b")) return;
   var css = document.querySelector('link[rel="stylesheet"][href*="site.css"]');
@@ -31,5 +31,9 @@
   a.className = "geri-bag";
   a.href = new URL("../../baglantilar/", css.href).href;
   a.textContent = "← Bağlantılar";
-  document.body.appendChild(a);
+  var ust = document.querySelector(".ust");
+  var marka = ust && ust.querySelector(".marka");
+  if (!marka) return;
+  ust.classList.add("bag-geri");
+  marka.insertAdjacentElement("afterend", a);
 })();
