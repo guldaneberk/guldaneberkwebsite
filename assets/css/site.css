@@ -291,3 +291,24 @@ button.dugme { font-family: var(--govde); }
 .taslak-not { font-size: 0.9rem; font-weight: 800; color: var(--mercan); }
 @media (max-width: 900px) { .kapilar { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 520px) { .kapilar { grid-template-columns: 1fr; } .icf-bant { grid-template-columns: 1fr; } }
+
+/* ───────── Bağlantılar (Instagram biyo sayfası) ───────── */
+.bag { width: min(100% - 32px, 560px); margin-inline: auto; padding: 40px 0 56px; }
+.bag-ust { text-align: center; margin-bottom: 36px; }
+.bag-ust .logo-dikey { width: 170px; height: auto; margin: 0 auto 14px; }
+.bag-ust p { margin: 0; font-size: 1.02rem; }
+.bag-bolum { margin-top: 34px; padding: 0; }
+.bag-bolum > .etiket { margin-bottom: 12px; }
+.bag-kart { position: relative; display: block; background: var(--kart); border-radius: 22px; box-shadow: var(--golge); padding: 26px 24px 22px; margin-bottom: 14px; text-decoration: none; color: var(--murekkep); overflow: hidden; transition: transform .15s; }
+.bag-kart:hover { transform: translateY(-2px); }
+.bag-kart .kapi-bant { height: 8px; }
+.bag-kart .ust-bilgi { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mercan); margin: 0 0 6px; }
+.bag-kart strong { display: block; font-family: var(--baslik); font-size: 1.28rem; line-height: 1.2; color: var(--gok); margin-bottom: 6px; }
+.bag-kart .aciklama { font-size: 0.98rem; margin: 0 0 14px; }
+.bag-kart .git { font-weight: 800; color: var(--gok); font-size: 0.98rem; }
+.bag-kart.sakin { background: transparent; box-shadow: inset 0 0 0 2px var(--kum); }
+.bag-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.bag-liste a { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--kart); border-radius: 999px; padding: 15px 24px; text-decoration: none; color: var(--murekkep); font-weight: 800; box-shadow: var(--golge); }
+.bag-liste a::after { content: "→"; color: var(--gok); }
+.bag-liste a:hover { color: var(--gok); }
+.bag-alt { text-align: center; margin-top: 40px; font-size: 0.9rem; opacity: .75; }
