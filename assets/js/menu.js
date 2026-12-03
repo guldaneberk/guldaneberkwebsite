@@ -22,7 +22,7 @@
   }
 })();
 
-// Bağlantılar sayfasından (?b=1) gelindiyse üst şeritte, logonun yanında "← Bağlantılar" düğmesi gösterir.
+// Bağlantılar sayfasından (?b=1) gelindiyse üst şeritte, logonun yanında "← Geri dön" düğmesi gösterir (bağlantılar sayfasına götürür).
 (function () {
   if (!new URLSearchParams(window.location.search).has("b")) return;
   var css = document.querySelector('link[rel="stylesheet"][href*="site.css"]');
@@ -30,7 +30,7 @@
   var a = document.createElement("a");
   a.className = "geri-bag";
   a.href = new URL("../../baglantilar/", css.href).href;
-  a.textContent = "← Bağlantılar";
+  a.textContent = "← Geri dön";
   var ust = document.querySelector(".ust");
   var marka = ust && ust.querySelector(".marka");
   if (!marka) return;
