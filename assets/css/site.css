@@ -312,3 +312,16 @@ button.dugme { font-family: var(--govde); }
 .bag-liste a::after { content: "→"; color: var(--gok); }
 .bag-liste a:hover { color: var(--gok); }
 .bag-alt { text-align: center; margin-top: 40px; font-size: 0.9rem; opacity: .75; }
+
+/* ───────── Program metni, modüller, telefonda başlık taşması ───────── */
+.program-metin { max-width: 760px; }
+.program-metin p { font-size: 1.1rem; }
+.modul-liste { margin: 0; padding-left: 1.4em; display: grid; gap: 8px; font-weight: 700; }
+.modul-liste li::marker { color: var(--mercan); font-family: var(--baslik); }
+h1, h2, h3 { overflow-wrap: break-word; }
+.sayfa-ust .panel > *, .cember-bant .panel > * { min-width: 0; }
+@media (max-width: 520px) { .sayfa-ust h1 { font-size: clamp(1.7rem, 7.4vw, 2.2rem); } }
+
+/* ───────── Bağlantılar sayfasına geri dönüş ───────── */
+.geri-bag { position: fixed; left: 16px; bottom: 16px; z-index: 30; background: var(--gok); color: var(--kart); text-decoration: none; font-weight: 800; font-size: 0.95rem; padding: 12px 18px; border-radius: 999px; box-shadow: var(--golge); }
+.geri-bag:hover { background: var(--gok-koyu); }

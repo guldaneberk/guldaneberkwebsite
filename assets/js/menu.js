@@ -21,3 +21,15 @@
     kontrol();
   }
 })();
+
+// Bağlantılar sayfasından (?b=1) gelindiyse sol altta "← Bağlantılar" düğmesi gösterir.
+(function () {
+  if (!new URLSearchParams(window.location.search).has("b")) return;
+  var css = document.querySelector('link[rel="stylesheet"][href*="site.css"]');
+  if (!css) return;
+  var a = document.createElement("a");
+  a.className = "geri-bag";
+  a.href = new URL("../../baglantilar/", css.href).href;
+  a.textContent = "← Bağlantılar";
+  document.body.appendChild(a);
+})();
