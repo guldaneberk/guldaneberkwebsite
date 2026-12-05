@@ -326,3 +326,17 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .geri-bag { flex: none; background: var(--kum); color: var(--murekkep); text-decoration: none; font-weight: 800; font-size: 0.9rem; padding: 10px 16px; border-radius: 999px; white-space: nowrap; }
 .geri-bag:hover { background: var(--gok); color: var(--kart); }
 @media (max-width: 520px) { .ust.bag-geri .marka > span { display: none; } }
+
+/* Broker programı sayfası */
+.brk-baslik { font-size: clamp(1.4rem, 3vw, 1.9rem); margin: 0 0 20px; max-width: 34ch; }
+.brk-sorular { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 20px; }
+.brk-sorular li { background: var(--kart); border-radius: 14px; padding: 14px 18px; display: grid; gap: 4px; }
+.brk-soru { font-weight: 700; }
+.brk-etiket { font-size: 0.75rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--mercan); }
+.brk-paketler { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 24px; }
+.brk-paket { background: var(--kart); border-radius: 18px; padding: 22px 24px; border-top: 6px solid var(--gok); }
+.brk-paket.iki { border-top-color: var(--mercan); }
+.brk-paket h3 { font-size: 1.3rem; color: var(--gok); margin: 0 0 10px; }
+.brk-paket ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-weight: 600; }
+.brk-paket ul li::marker { color: var(--mercan); }
+@media (max-width: 700px) { .brk-sorular, .brk-paketler { grid-template-columns: 1fr; } }
