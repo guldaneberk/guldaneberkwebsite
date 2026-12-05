@@ -337,6 +337,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .brk-paket { background: var(--kart); border-radius: 18px; padding: 22px 24px; border-top: 6px solid var(--gok); }
 .brk-paket.iki { border-top-color: var(--mercan); }
 .brk-paket h3 { font-size: 1.3rem; color: var(--gok); margin: 0 0 10px; }
-.brk-paket ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-weight: 600; }
-.brk-paket ul li::marker { color: var(--mercan); }
+.brk-paket ol { margin: 0; padding-left: 1.5em; display: grid; gap: 8px; font-weight: 600; }
+.brk-paket ol li::marker { color: var(--mercan); font-family: var(--baslik); font-weight: 800; }
 @media (max-width: 700px) { .brk-sorular, .brk-paketler { grid-template-columns: 1fr; } }
