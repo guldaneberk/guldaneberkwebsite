@@ -43,7 +43,7 @@
     dugme.disabled = true; yaz("Gönderiliyor…");
     fetch(A.supabaseUrl + "/rest/v1/mesajlar", {
       method: "POST",
-      headers: { "apikey": A.supabaseAnahtar, "Authorization": "Bearer " + A.supabaseAnahtar, "Content-Type": "application/json", "Prefer": "return=minimal" },
+      headers: { "apikey": A.supabaseAnahtar, "Content-Type": "application/json", "Prefer": "return=minimal" },
       body: JSON.stringify({
         ad: v("ad").slice(0, 120), kurum: v("kurum").slice(0, 160), eposta: v("eposta").slice(0, 200),
         telefon: v("telefon").slice(0, 40), konu: v("konu").slice(0, 120), mesaj: v("mesaj").slice(0, 4000),

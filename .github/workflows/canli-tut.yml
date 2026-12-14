@@ -16,4 +16,4 @@ jobs:
           URL=$(grep -oP 'supabaseUrl:\s*"\K[^"]*' assets/js/ayarlar.js || true)
           KEY=$(grep -oP 'supabaseAnahtar:\s*"\K[^"]*' assets/js/ayarlar.js || true)
           if [ -z "$URL" ] || [ -z "$KEY" ]; then echo "Supabase ayarlı değil, atlandı."; exit 0; fi
-          curl -fsS -X POST "$URL/rest/v1/rpc/ping" -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" -d '{}'
+          curl -fsS -X POST "$URL/rest/v1/rpc/ping" -H "apikey: $KEY" -H "Content-Type: application/json" -d '{}'

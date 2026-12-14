@@ -44,7 +44,7 @@ Supabase ayarlanana kadar form eskisi gibi ziyaretçinin e-posta uygulamasını 
 2. SQL Editor → `supabase/kurulum.sql` dosyasının tamamını yapıştırıp çalıştırın. Levent de paneli görecekse dosyadaki yorumlu satırı kendi e-postasıyla çalıştırın.
 3. Authentication → Sign In / Providers: **Allow new users to sign up** kapalı olsun (panelde kimse kendi hesabını açamasın).
 4. Authentication → Users → Add user: `guldaneberk@gmail.com`, güçlü bir şifre, "Auto confirm" işaretli. Şifreyi Güldane'ye ayrıca iletin.
-5. Project Settings → API: **Project URL** ve **anon public** anahtarını `assets/js/ayarlar.js` içine yazın. (`service_role` anahtarı asla siteye yazılmaz.)
+5. **Project URL** ve **Publishable key** (`sb_publishable_…` ile başlar) değerlerini `assets/js/ayarlar.js` içine yazın. **Secret key** (`sb_secret_…`) veya eski `service_role` anahtarı asla siteye yazılmaz.
 6. Önizlemede formu deneyin, /yonetim/ sayfasına giriş yapın, mesajın göründüğünü kontrol edin.
 
 Notlar:

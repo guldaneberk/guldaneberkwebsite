@@ -21,7 +21,7 @@
       fetch(A.supabaseUrl + "/rest/v1/olaylar", {
         method: "POST",
         keepalive: true,
-        headers: { "apikey": A.supabaseAnahtar, "Authorization": "Bearer " + A.supabaseAnahtar, "Content-Type": "application/json", "Prefer": "return=minimal" },
+        headers: { "apikey": A.supabaseAnahtar, "Content-Type": "application/json", "Prefer": "return=minimal" },
         body: JSON.stringify(veri)
       }).catch(function () {});
     } catch (e) {}
