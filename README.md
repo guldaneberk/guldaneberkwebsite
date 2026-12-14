@@ -26,7 +26,7 @@ Bütün bağlantılar göreli; site hem `guldaneberk.github.io/guldaneberkwebsit
 
 ## Yeni etkinlik eklemek
 
-1. `atolyeler/zavalli-mi-o-sindirella/` klasörünü kopyalayın, yeni adla (küçük harf, Türkçe karakter yok, tire ile) adlandırın.
+1. `_sablonlar/etkinlik-sayfasi/` klasörünü `atolyeler/` içine kopyalayın, yeni adla (küçük harf, Türkçe karakter yok, tire ile) adlandırın. (`_` ile başlayan klasörler GitHub Pages'te yayınlanmaz; şablon sitede görünmez.)
 2. Sayfadaki başlık, kimler için, kazanımlar, tarih/saat/süre, biçim, kontenjan, tekrar izleme ve kayıt bağlantısını değiştirin. Tarih ve saat sade metin olarak yazılır.
 3. Etkinlik kesinleşince `<meta name="robots" content="noindex">` satırını ve üstteki "Örnek etkinlik sayfası" şeridini silin.
 4. `atolyeler/index.html` içinde bir kart (`<a class="kart">`) ekleyin; bağlantısı yeni klasörü göstersin.
