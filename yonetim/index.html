@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Yönetim · Güldane Berk</title>
+  <meta name="theme-color" content="#F8F2E8">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/monogram.svg">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="yonetim">
+<header class="ust">
+  <div class="kap">
+    <a class="marka" href="../" aria-label="Siteye dön">
+      <img src="../assets/img/fil.svg" alt="" width="64" height="36">
+      <span><span class="marka-ad">Güldane Berk</span><span class="marka-alt">Yönetim</span></span>
+    </a>
+    <button class="dugme ikincil" id="cikis" hidden>Çıkış</button>
+  </div>
+</header>
+
+<main class="kap">
+  <section id="giris-bolumu" class="yn-giris" hidden>
+    <div class="panel">
+      <h1 class="bolum-baslik">Giriş</h1>
+      <form class="form" id="giris-formu">
+        <label>E-posta<input name="eposta" type="email" required autocomplete="username"></label>
+        <label>Şifre<input name="sifre" type="password" required autocomplete="current-password"></label>
+        <button class="dugme" type="submit">Giriş yap →</button>
+        <p class="yn-not" id="giris-durum" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="ayar-yok" hidden>
+    <div class="panel"><h1 class="bolum-baslik">Panel henüz kurulmadı.</h1><p>README'deki "İletişim formu ve yönetim paneli" adımları tamamlanınca bu sayfa çalışır.</p></div>
+  </section>
+
+  <section id="panel" hidden>
+    <div class="yn-ust">
+      <h1 class="bolum-baslik">Son <select id="gun" aria-label="Gün sayısı"><option value="7">7</option><option value="30" selected>30</option><option value="90">90</option><option value="365">365</option></select> gün</h1>
+      <button class="dugme ikincil" id="yenile">Yenile</button>
+    </div>
+    <div class="yn-sayilar" id="sayilar"></div>
+
+    <div class="yn-iki">
+      <div class="panel"><h2>En çok görüntülenen sayfalar</h2><table class="yn-tablo" id="sayfalar"></table></div>
+      <div class="panel"><h2>Ziyaretçiler nereden geldi?</h2><table class="yn-tablo" id="kaynaklar"></table></div>
+    </div>
+
+    <div class="panel yn-mesajlar">
+      <div class="yn-ust"><h2>Mesajlar</h2>
+        <label class="yn-filtre">Göster <select id="filtre"><option value="yeni,okundu">Yeni ve okunmuş</option><option value="yeni">Yalnızca yeni</option><option value="arsiv">Arşiv</option></select></label>
+      </div>
+      <div id="mesajlar"></div>
+    </div>
+    <p class="yn-not">E-posta tıklamaları yalnızca sayılır; tıklayanın kim olduğu bilinemez. Kim olduğunu bırakan kişiler yukarıdaki Mesajlar listesindedir.</p>
+  </section>
+</main>
+
+<script src="../assets/js/ayarlar.js"></script>
+<script src="../assets/js/yonetim.js"></script>
+</body>
+</html>
