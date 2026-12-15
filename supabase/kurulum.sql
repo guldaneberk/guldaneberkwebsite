@@ -5,6 +5,7 @@
 create table if not exists public.yoneticiler (
   eposta text primary key
 );
+alter table public.yoneticiler enable row level security; -- kural yok: siteden kimse okuyamaz
 insert into public.yoneticiler (eposta) values ('guldaneberk@gmail.com') on conflict do nothing;
 -- Levent de görecekse: insert into public.yoneticiler (eposta) values ('LEVENT_EPOSTA') on conflict do nothing;
 
