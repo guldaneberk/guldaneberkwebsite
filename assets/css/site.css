@@ -446,3 +446,13 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .yazi p.yazi-imza { font-size: 1rem; margin: 40px 0 0; }
 .yazi-diger { font-size: 1.3rem; margin: 48px 0 16px; }
 @media (max-width: 520px) { .yazi-kap .panel { padding: 28px 22px; } }
+
+/* ───────── Ana sayfa: iki kapı ───────── */
+.unvan-ust { font-size: 0.85rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mercan); margin-bottom: 18px; }
+.kapi-baslik { font-size: clamp(1.4rem, 3vw, 1.9rem); margin-bottom: 6px; scroll-margin-top: 110px; }
+.kapi-baslik.ikinci { margin-top: 56px; }
+.kapi-alt { max-width: 60ch; margin-bottom: 24px; }
+@media (min-width: 961px) { .izgara.besli { grid-template-columns: repeat(6, 1fr); } .izgara.besli > * { grid-column: span 2; } .izgara.besli > :nth-child(n+4) { grid-column: span 3; } }
+.koclar-kart { box-shadow: inset 0 6px 0 var(--gok); }
+.koclar-kart .ikili { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 40px; }
+@media (max-width: 700px) { .koclar-kart .ikili { grid-template-columns: 1fr; } }
