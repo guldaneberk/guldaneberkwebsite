@@ -12,6 +12,8 @@ Yazı tipleri (Poppins, Caveat, Nunito) SIL Open Font License ile kullanılır; 
 | `index.html` | Ana sayfa: Giriş, Hakkımda, Hizmetler, Kitap, İletişim |
 | `atolyeler/index.html` | Atölyeler ve Etkinlikler listesi (kartlar) |
 | `atolyeler/<etkinlik-adi>/index.html` | Her etkinliğin kendi sayfası |
+| `blog/index.html` | Blog Yazıları: üç başlık (Hikâyeler; Okul, Öğrenci, Ebeveyn; Gayrimenkul Koçluğu) |
+| `blog/<yazi-adi>/index.html` | Her yazının kendi sayfası |
 | `assets/css/site.css` | Renkler (Sıcak Düzen), yazı tipleri, düzen |
 | `assets/fonts/` | Siteye gömülü yazı tipleri (Google'a istek gitmez) |
 | `assets/img/` | Logo (SVG), fil ikonu, monogram, favicon |
@@ -34,6 +36,12 @@ Bütün bağlantılar göreli; site hem `guldaneberk.github.io/guldaneberkwebsit
 Logoların asılları Google Drive'da: `Koc_Sistemi/Marka`.
 
 Kural: hiçbir değişiklik Güldane önizlemeyi görüp onaylamadan `main` dalına gitmez. Repoya koçluk alan kişilerle ilgili bilgi, ücret taslağı veya kişisel veri konmaz.
+
+## Yeni blog yazısı eklemek
+
+1. Var olan bir yazının klasörünü (`blog/<yazi-adi>/`) yeni adla kopyalayın; sayfa başlığı, açıklama, etiket ve metni değiştirin.
+2. Alttaki davet, yazının başlığıyla ilgili çalışma alanına gitsin; "Diğer yazılar" listesini güncelleyin.
+3. `blog/index.html` içinde ilgili başlığa bir kart ekleyin. Başlığın ilk yazısıysa "yakında" cümlesini silin.
 
 ## İletişim formu ve yönetim paneli
 

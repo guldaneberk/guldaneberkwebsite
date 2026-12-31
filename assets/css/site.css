@@ -431,3 +431,18 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .olay-foto img.genis { aspect-ratio: auto; }
 .olay-ikili { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
 @media (max-width: 760px) { .olay-ikili { grid-template-columns: 1fr; } }
+
+/* ───────── Blog ───────── */
+.kapilar.uclu { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { .kapilar.uclu { grid-template-columns: 1fr; } }
+.yazi-yol { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 24px 0 0; font-weight: 800; }
+.yazi-yol a { text-decoration: none; }
+.yazi-kap { max-width: 800px; }
+.sayfa-ust .panel.yazi { display: block; }
+.yazi h1 { font-size: clamp(1.9rem, 5vw, 2.9rem); }
+.yazi p { font-size: 1.18rem; line-height: 1.75; margin-bottom: 1.4em; }
+.yazi p.etiket { font-size: 0.8rem; margin-bottom: 14px; }
+.yazi p.yazi-alt { font-size: 1.12rem; opacity: .85; padding-bottom: 24px; border-bottom: 2px solid var(--kum); margin-bottom: 32px; }
+.yazi p.yazi-imza { font-size: 1rem; margin: 40px 0 0; }
+.yazi-diger { font-size: 1.3rem; margin: 48px 0 16px; }
+@media (max-width: 520px) { .yazi-kap .panel { padding: 28px 22px; } }
